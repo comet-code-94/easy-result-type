@@ -1,0 +1,18 @@
+{
+  "name": "@comet-code-94/easy-result-type",
+  "version": "1.5.6",
+  "description": "Typed, zero-dependency TypeScript helper library for result type (6da82d).",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "keywords": [
+    "result-type",
+    "typescript",
+    "sandbox"
+  ],
+  "author": "comet-code-94",
+  "license": "BSD-3-Clause"
+}
