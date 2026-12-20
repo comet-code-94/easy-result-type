@@ -1,0 +1,7 @@
+# comet-code-94 local ignores (6da82d)
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+coverage/
+.turbo/
